@@ -39,7 +39,7 @@ He trabajado como **Project Manager**, coordinando equipos de desarrollo y entre
 <div align="center">
 
 <a href="https://gabo-gs.github.io/#proyectos"><img src="https://gabo-gs.github.io/p-simas.webp" alt="SIMAS Torreón App: diseño de app móvil en Figma" width="49%"></a>
-<a href="https://gabo-gs.github.io/#proyectos"><img src="https://gabo-gs.github.io/p-marca-el-cambio.webp" alt="Marca el Cambio: diseño de app móvil en Figma" width="49%"></a>
+<a href="https://gabo-gs.github.io/#proyectos"><img src="https://gabo-gs.github.io/p-marca-app.webp" alt="Marca el Cambio: diseño de app móvil en Figma" width="49%"></a>
 
 <br>
 
