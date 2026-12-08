@@ -38,12 +38,12 @@ He trabajado como **Project Manager**, coordinando equipos de desarrollo y entre
 
 <div align="center">
 
-<a href="https://gabo-gs.github.io/#proyectos"><img src="https://gabo-gs.github.io/marca-el-cambio.webp" alt="Marca el Cambio: diseño de app móvil en Figma" width="49%"></a>
-<a href="https://gabo-gs.github.io/#proyectos"><img src="https://gabo-gs.github.io/torreon.webp" alt="TORREON: diseño de app móvil en Figma" width="49%"></a>
+<a href="https://gabo-gs.github.io/#proyectos"><img src="https://gabo-gs.github.io/p-simas.webp" alt="SIMAS Torreón App: diseño de app móvil en Figma" width="49%"></a>
+<a href="https://gabo-gs.github.io/#proyectos"><img src="https://gabo-gs.github.io/p-marca-el-cambio.webp" alt="Marca el Cambio: diseño de app móvil en Figma" width="49%"></a>
 
 <br>
 
-**[Ver los proyectos con vista previa y mis certificaciones →](https://gabo-gs.github.io/)**
+**[Ver los 18 proyectos con vista previa y mis certificaciones →](https://gabo-gs.github.io/)**
 
 </div>
 
@@ -130,7 +130,7 @@ He trabajado como **Project Manager**, coordinando equipos de desarrollo y entre
 
 **¿Tienes un proyecto o una vacante en mente?** Escríbeme, con gusto platicamos.
 
-<a href="mailto:gabogs333@gmail.com"><b>gabogs333@gmail.com</b></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/gabriel-dev-web/"><b>LinkedIn</b></a> &nbsp;·&nbsp; <a href="https://www.youtube.com/@abiel_26"><b>YouTube</b></a>
+<a href="https://wa.me/528715668371"><b>WhatsApp</b></a> &nbsp;·&nbsp; <a href="mailto:gabogs333@gmail.com"><b>gabogs333@gmail.com</b></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/gabriel-dev-web/"><b>LinkedIn</b></a> &nbsp;·&nbsp; <a href="https://www.youtube.com/@abiel_26"><b>YouTube</b></a>
 
 <br><br>
 
