@@ -4,10 +4,10 @@
 
 <br>
 
+<a href="https://gabo-gs.github.io/"><img src="assets/b-portafolio.svg" alt="Portafolio web de diseño UI/UX" height="40"></a>
 <a href="https://www.linkedin.com/in/gabriel-dev-web/"><img src="assets/b-linkedin.svg" alt="LinkedIn" height="40"></a>
 <a href="https://www.youtube.com/@abiel_26"><img src="assets/b-youtube.svg" alt="YouTube" height="40"></a>
-<a href="https://drive.google.com/drive/folders/1rX9ZITAihA2YSopexTUBZXS3wcihwu0S?usp=sharing"><img src="assets/b-figma.svg" alt="Portafolio de diseño en Figma" height="40"></a>
-<a href="https://drive.google.com/drive/folders/1GkBDWDO8tvYG8-DNhAJyc2VU8P-VlnK2?usp=sharing"><img src="assets/b-certs.svg" alt="Certificaciones" height="40"></a>
+<a href="https://gabo-gs.github.io/#certificaciones"><img src="assets/b-certs.svg" alt="Certificaciones" height="40"></a>
 <a href="mailto:gabogs333@gmail.com"><img src="assets/b-correo.svg" alt="Correo" height="40"></a>
 
 <br><br>
@@ -26,11 +26,26 @@
 
 <br>
 
-Soy **diseñador UI/UX y desarrollador** de Torreón, Coahuila. Me muevo cómodo entre el diseño en **Figma** y el código: construyo interfaces **front-end** y apps **Android** (Kotlin y Jetpack Compose) para llevar un producto desde la idea hasta un prototipo funcional.
+Soy **diseñador UI/UX** de Torreón, Coahuila. Diseño **interfaces y experiencias para apps móviles y web** en **Figma**, cuidando que cada pantalla se entienda a primera vista. Como también programo (**front-end** y apps **Android** con Kotlin y Jetpack Compose), pienso en cómo se va a construir cada diseño desde el primer boceto.
 
 He trabajado como **Project Manager**, coordinando equipos de desarrollo y entregables, y me gusta **automatizar procesos** con n8n, Make, Excel y macros.
 
-> 🌎 *English:* UI/UX designer and front-end / Android developer based in Torreón, Mexico. I design in Figma, build with Kotlin, React and Laravel, and I've led projects as a Project Manager.
+> 🌎 *English:* UI/UX designer based in Torreón, Mexico. I design mobile and web interfaces in Figma, and I also build front-end and Android apps (Kotlin, React, Laravel). I've led projects as a Project Manager.
+
+<br>
+
+<img src="assets/h-diseno.svg" alt="Diseño UI/UX" width="100%">
+
+<div align="center">
+
+<a href="https://gabo-gs.github.io/#proyectos"><img src="https://gabo-gs.github.io/marca-el-cambio.webp" alt="Marca el Cambio: diseño de app móvil en Figma" width="49%"></a>
+<a href="https://gabo-gs.github.io/#proyectos"><img src="https://gabo-gs.github.io/torreon.webp" alt="TORREON: diseño de app móvil en Figma" width="49%"></a>
+
+<br>
+
+**[Ver los proyectos con vista previa y mis certificaciones →](https://gabo-gs.github.io/)**
+
+</div>
 
 <br>
 
@@ -84,18 +99,26 @@ He trabajado como **Project Manager**, coordinando equipos de desarrollo y entre
 
 | Proyecto | Tecnología | De qué trata |
 | :-- | :-- | :-- |
-| [**JASSO-MULTIPLATFORM**](https://github.com/MasterGabriel26/JASSO-MULTIPLATFORM) | `Kotlin` | Aplicación multiplataforma |
-| [**jasso_cliente_android**](https://github.com/MasterGabriel26/jasso_cliente_android) | `Kotlin` | App Android para el cliente |
-| [**AnbielFood**](https://github.com/MasterGabriel26/AnbielFood) ⭐ | `Kotlin` | App de comida |
-| [**centroTerapeutico**](https://github.com/MasterGabriel26/centroTerapeutico) | `TypeScript` | Proyecto para un centro terapéutico |
-| [**Encript-Chat-Laravel**](https://github.com/MasterGabriel26/Encript-Chat-Laravel) | `PHP` · `Laravel` | Chat con cifrado |
-| [**landing-page-anexo**](https://github.com/MasterGabriel26/landing-page-anexo) | `HTML` | Landing page |
-| [**abiel-portfolio-react**](https://github.com/MasterGabriel26/abiel-portfolio-react) | `JavaScript` · `React` | Portafolio en React |
-| [**portfolio**](https://github.com/MasterGabriel26/portfolio) | `HTML` | Portafolio web |
+| [**JASSO-MULTIPLATFORM**](https://github.com/gabo-gs/JASSO-MULTIPLATFORM) | `Kotlin` | Aplicación multiplataforma |
+| [**jasso_cliente_android**](https://github.com/gabo-gs/jasso_cliente_android) | `Kotlin` | App Android para el cliente |
+| [**AnbielFood**](https://github.com/gabo-gs/AnbielFood) ⭐ | `Kotlin` | App de comida |
+| [**centroTerapeutico**](https://github.com/gabo-gs/centroTerapeutico) | `TypeScript` | Proyecto para un centro terapéutico |
+| [**Encript-Chat-Laravel**](https://github.com/gabo-gs/Encript-Chat-Laravel) | `PHP` · `Laravel` | Chat con cifrado |
+| [**landing-page-anexo**](https://github.com/gabo-gs/landing-page-anexo) | `HTML` | Landing page |
+| [**abiel-portfolio-react**](https://github.com/gabo-gs/abiel-portfolio-react) | `JavaScript` · `React` | Portafolio en React |
+| [**portfolio**](https://github.com/gabo-gs/portfolio) | `HTML` | Portafolio web |
 
-<p align="right"><a href="https://github.com/MasterGabriel26?tab=repositories">Ver todos los repositorios →</a></p>
+<p align="right"><a href="https://github.com/gabo-gs?tab=repositories">Ver todos los repositorios →</a></p>
 
 </details>
+
+<br>
+
+<img src="assets/h-contribuciones.svg" alt="Contribuciones" width="100%">
+
+<div align="center">
+<img src="assets/contributions.svg" alt="Línea de tiempo animada de mis contribuciones públicas en GitHub desde 2022" width="100%">
+</div>
 
 <br>
 
